@@ -17,7 +17,7 @@
 <!--
 ## About Me
 
-I am Yutong Li, a passionate robotics and autonomous systems enthusiast with a robust skill set in programming and a strong background in working with various hardware platforms. With proficiency in languages like C/C++, Golang, and Python, I strive to develop innovative solutions in the field of robotics and autonomous navigation.
+I am Yutong Li, a robotics and autonomous systems Ph.D student with a skill set in programming and a background in working with various hardware platforms. With proficiency in languages like C/C++, Golang, and Python, I strive to develop innovative solutions in the field of robotics and autonomous control.
 
 ### Areas of Expertise:
 - **Programming Languages:** I am well-versed in C/C++, Golang, Python, Shell, and LaTeX, which enables me to efficiently tackle a wide range of software development tasks.
@@ -34,3 +34,5 @@ If you are interested in collaborating on robotics projects or want to dive deep
 Happy coding! 👨‍💻
 ```}
 --!>
+
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=raiots)](https://github.com/anuraghazra/github-readme-stats)
