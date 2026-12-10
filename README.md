@@ -34,5 +34,3 @@ If you are interested in collaborating on robotics projects or want to dive deep
 Happy coding! 👨‍💻
 ```}
 --!>
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=raiots)](https://github.com/anuraghazra/github-readme-stats)
